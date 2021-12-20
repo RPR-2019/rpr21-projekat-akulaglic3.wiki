@@ -2,7 +2,7 @@
 2. Ako može biti više apoteka, koje podaci opisuju jednu apoteke?
 3. Koje su sve funkcionalnosti koje aplikacija treba da pruža za jednu apoteku?
 4. Da li je aplikacija namjenjena da bude korištena od strane apotekara koji radi u apoteci ili je namjenjena da bude korištena od strane kupaca neke apoteke, ili treba imati podršku za obje vrste usluge?
-5 Da li može biti više radnika u jednoj apoteci?
+5. Da li može biti više radnika u jednoj apoteci?
 6. Koje podatke o radniku treba sadržavati njegov račun?
 7. Da li svi radnici apoteke treba da imaju svoj korisnički račun?
 8. Da li svi kupci treba da imaju svoj korisnički račun?
