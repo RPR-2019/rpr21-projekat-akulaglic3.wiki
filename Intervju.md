@@ -15,5 +15,6 @@
 15. Da li postoje lijekove koje možemo kupiti jedino uz recept?
 16. Ako je odgovor na 12. pitanje potvrdan, na koji način kupac dobiva recept?
 17. Da li apotekar može biti otpušten ili dati otkaz?
+18. Da li imate posebnih želja vezanih za izgled aplikacije, npr. boja, layout itd.?
 
  
