@@ -7,14 +7,17 @@
 7. Da li svi radnici apoteke treba da imaju svoj korisnički račun?
 8. Da li svi kupci treba da imaju svoj korisnički račun?
 9. Koje podatke o kupcu treba sadržavati korisnički račun?
-10. Da li kupac ima mogučnost kupovine lijeka bez posjedovanja korisničkog računa?
-11. Da li apoteka treba da prati ukupan prihod od prodanih lijekova?
-12. Da li apotekar može po volji izbacivati lijekove iz prodaje?
-13. Da li lijek ima neku osobinu po kojem ga je moguće izbaciti iz prodaje, npr. datum trajanja?
-14. Koja su sve podaci koji opisuju jedan lijek?
-15. Da li postoje lijekove koje možemo kupiti jedino uz recept?
-16. Ako je odgovor na 12. pitanje potvrdan, na koji način kupac dobiva recept?
-17. Da li apotekar može biti otpušten ili dati otkaz?
-18. Da li imate posebnih želja vezanih za izgled aplikacije, npr. boja, layout itd.?
+10. Koji su podržani načini plaćanja za kupce?
+11. Da li kupac ima mogučnost kupovine lijeka bez posjedovanja korisničkog računa?
+12. Da li apoteka treba da prati ukupan prihod od prodanih lijekova?
+13. Da li apotekar može po volji izbacivati lijekove iz prodaje?
+14. Da li lijek ima neku osobinu po kojem ga je moguće izbaciti iz prodaje, npr. datum trajanja?
+15. Koja su sve podaci koji opisuju jedan lijek?
+16. Da li postoje lijekove koje možemo kupiti jedino uz recept?
+17. Ako je odgovor na 12. pitanje potvrdan, na koji način kupac dobiva recept?
+18. Da li apotekar može biti otpušten ili dati otkaz?
+19. Ko je ovlašten da daje otkaz ili da zapošljava radnike?
+20. Koji su sve jezici na kojima aplikacija treba da bude dostupna?
+21. Da li imate posebnih želja vezanih za izgled aplikacije, npr. boja, layout itd.?
 
  
